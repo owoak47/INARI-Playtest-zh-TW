@@ -1,0 +1,12 @@
+{
+  "game": "INARI Playtest",
+  "date": "2026-12-09",
+  "files": {
+    "Inari_Data/data.unity3d": "9691e03f937b207a7237ac6563c3b071858d0ac0c5b31bb4fdf2c54955773e4b",
+    "Inari_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle": "f4eacd9ed8d54c87f8ed5a54877a664d65d6fab2b6acf1f761380f025d0fd69e",
+    "Inari_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-english(en)_assets_all.bundle": "57802037df88c706ed2624eaab7da6259a294ad91ba763121d1a52e423ba29f8",
+    "Inari_Data/StreamingAssets/aa/StandaloneWindows64/localization-locales_assets_all.bundle": "884e52f3c34df842418fab64ed7916234b50636f32f9b61776bddc3d723dde65",
+    "Inari_Data/StreamingAssets/aa/catalog.bin": "1fd3269782b734462fdaf70458f094f6879e8f345bd644b33d98030b0e6ca4ed",
+    "Inari_Data/StreamingAssets/aa/catalog.hash": "94e7240934c51ee30f42b714669d4d4b6d1a8aa8d6a97dfe7b3e0a5db2f2e489"
+  }
+}
